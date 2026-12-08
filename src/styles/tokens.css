@@ -1,0 +1,140 @@
+/* Design tokens derived directly from /public/logo.jpg
+   Logo colors:
+   - Royal Cobalt Circle: #0715FC / #0A15E9
+   - Deep Seal Indigo:    #060798 / #040678
+   - Laurel Gold/Bronze:  #B89457 / #B68C49
+   - Crisp Seal White:    #FEFEFE / #E7EAFB
+*/
+
+:root {
+  color-scheme: light dark;
+
+  --font-sans: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  --font-devanagari: 'Noto Sans Devanagari', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Light theme raw tokens */
+  --color-primary-light: #0A1AE6;
+  --color-primary-hover-light: #060F9E;
+  --color-primary-soft-light: #E8ECFF;
+  --color-secondary-light: #0B125E;
+  --color-topbar-bg-light: #0B125E;
+  --color-accent-light: #8A631D;
+  --color-accent-border-light: #B89457;
+  --color-accent-soft-light: #FDF6E7;
+  --color-bg-light: #F6F7FB;
+  --color-surface-light: #FFFFFF;
+  --color-surface-elevated-light: #FFFFFF;
+  --color-border-light: #DCE1F2;
+  --color-text-light: #0B1033;
+  --color-text-muted-light: #4A5173;
+  --color-success-light: #157347;
+  --color-success-soft-light: #E8F6EE;
+  --color-warning-light: #945B00;
+  --color-warning-soft-light: #FFF6E0;
+  --color-error-light: #B42318;
+  --color-error-soft-light: #FEECEB;
+
+  /* Dark theme raw tokens */
+  --color-primary-dark: #6887FF;
+  --color-primary-hover-dark: #8AA2FF;
+  --color-primary-soft-dark: #182352;
+  --color-secondary-dark: #9AB1FF;
+  --color-topbar-bg-dark: #050818;
+  --color-accent-dark: #D6B06A;
+  --color-accent-border-dark: #B89457;
+  --color-accent-soft-dark: #292112;
+  --color-bg-dark: #070B1E;
+  --color-surface-dark: #101633;
+  --color-surface-elevated-dark: #151E42;
+  --color-border-dark: #232C59;
+  --color-text-dark: #F1F4FF;
+  --color-text-muted-dark: #AAB3D6;
+  --color-success-dark: #3DD68C;
+  --color-success-soft-dark: #0E2B1E;
+  --color-warning-dark: #F0B449;
+  --color-warning-soft-dark: #2C210C;
+  --color-error-dark: #F87171;
+  --color-error-soft-dark: #321518;
+
+  /* Active semantic tokens (default light, switched via [data-theme] or light-dark()) */
+  --color-primary: var(--color-primary-light);
+  --color-primary-hover: var(--color-primary-hover-light);
+  --color-primary-soft: var(--color-primary-soft-light);
+  --color-secondary: var(--color-secondary-light);
+  --color-topbar-bg: var(--color-topbar-bg-light);
+  --color-accent: var(--color-accent-light);
+  --color-accent-border: var(--color-accent-border-light);
+  --color-accent-soft: var(--color-accent-soft-light);
+  --color-bg: var(--color-bg-light);
+  --color-surface: var(--color-surface-light);
+  --color-surface-elevated: var(--color-surface-elevated-light);
+  --color-border: var(--color-border-light);
+  --color-text: var(--color-text-light);
+  --color-text-muted: var(--color-text-muted-light);
+  --color-success: var(--color-success-light);
+  --color-success-soft: var(--color-success-soft-light);
+  --color-warning: var(--color-warning-light);
+  --color-warning-soft: var(--color-warning-soft-light);
+  --color-error: var(--color-error-light);
+  --color-error-soft: var(--color-error-soft-light);
+
+  --shadow-sm: 0 1px 2px rgba(11, 16, 51, 0.05);
+  --shadow-md: 0 8px 24px -6px rgba(11, 18, 94, 0.08), 0 2px 6px -1px rgba(11, 16, 51, 0.04);
+  --shadow-lg: 0 18px 40px -12px rgba(10, 26, 230, 0.14), 0 4px 12px -2px rgba(11, 16, 51, 0.06);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-primary: var(--color-primary-dark);
+  --color-primary-hover: var(--color-primary-hover-dark);
+  --color-primary-soft: var(--color-primary-soft-dark);
+  --color-secondary: var(--color-secondary-dark);
+  --color-topbar-bg: var(--color-topbar-bg-dark);
+  --color-accent: var(--color-accent-dark);
+  --color-accent-border: var(--color-accent-border-dark);
+  --color-accent-soft: var(--color-accent-soft-dark);
+  --color-bg: var(--color-bg-dark);
+  --color-surface: var(--color-surface-dark);
+  --color-surface-elevated: var(--color-surface-elevated-dark);
+  --color-border: var(--color-border-dark);
+  --color-text: var(--color-text-dark);
+  --color-text-muted: var(--color-text-muted-dark);
+  --color-success: var(--color-success-dark);
+  --color-success-soft: var(--color-success-soft-dark);
+  --color-warning: var(--color-warning-dark);
+  --color-warning-soft: var(--color-warning-soft-dark);
+  --color-error: var(--color-error-dark);
+  --color-error-soft: var(--color-error-soft-dark);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 26px -6px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 44px -10px rgba(0, 0, 0, 0.6);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --color-primary: var(--color-primary-dark);
+    --color-primary-hover: var(--color-primary-hover-dark);
+    --color-primary-soft: var(--color-primary-soft-dark);
+    --color-secondary: var(--color-secondary-dark);
+    --color-topbar-bg: var(--color-topbar-bg-dark);
+  --color-topbar-bg: var(--color-topbar-bg-dark);
+    --color-accent: var(--color-accent-dark);
+    --color-accent-border: var(--color-accent-border-dark);
+    --color-accent-soft: var(--color-accent-soft-dark);
+    --color-bg: var(--color-bg-dark);
+    --color-surface: var(--color-surface-dark);
+    --color-surface-elevated: var(--color-surface-elevated-dark);
+    --color-border: var(--color-border-dark);
+    --color-text: var(--color-text-dark);
+    --color-text-muted: var(--color-text-muted-dark);
+    --color-success: var(--color-success-dark);
+    --color-success-soft: var(--color-success-soft-dark);
+    --color-warning: var(--color-warning-dark);
+    --color-warning-soft: var(--color-warning-soft-dark);
+    --color-error: var(--color-error-dark);
+    --color-error-soft: var(--color-error-soft-dark);
+  }
+}
